@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادة ابتسامة الشروق | تواصل معنا</title>
+  <meta name="description" content="عنوان العيادة، ساعات العمل، ونموذج إرسال الاستفسارات." />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">ابتسامة الشروق</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      <nav class="nav-menu" data-nav-menu aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="doctors.html">الأطباء</a>
+        <a href="services.html">الخدمات</a>
+        <a href="appointment.html">حجز موعد</a>
+        <a href="contact.html" class="active" aria-current="page">تواصل معنا</a>
+      </nav>
+      <button class="theme-btn" type="button" data-theme-toggle>الوضع الداكن</button>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1>تواصل معنا</h1>
+    <p class="meta">العنوان: سموحة، شارع المشير — المواعيد: السبت إلى الخميس (10 ص - 9 م).</p>
+
+    <form class="form-box" novalidate data-validate-form data-success-message="تم إرسال استفسارك بنجاح.">
+      <div class="form-group">
+        <label for="c-fullname">الاسم</label>
+        <input id="c-fullname" name="fullname" type="text" />
+        <span class="error-msg" data-error="fullname"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="c-email">البريد الإلكتروني</label>
+        <input id="c-email" name="email" type="email" />
+        <span class="error-msg" data-error="email"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="c-notes">الاستفسار</label>
+        <textarea id="c-notes" name="notes" rows="4"></textarea>
+        <span class="error-msg" data-error="notes"></span>
+      </div>
+
+      <button class="btn primary" type="submit">إرسال الاستفسار</button>
+      <p class="status-msg" data-form-status aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>عيادة ابتسامة الشروق</strong><p class="meta">الإسكندرية — سموحة</p></div>
+      <nav aria-label="روابط الفوتر">
+        <a href="index.html">الرئيسية</a>
+        <a href="doctors.html">الأطباء</a>
+        <a href="services.html">الخدمات</a>
+        <a href="appointment.html">حجز موعد</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form_validation.js"></script>
+</body>
+</html>

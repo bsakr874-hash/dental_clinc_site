@@ -1,0 +1,64 @@
+:root {
+  --bg: #f4f8fb;
+  --surface: #ffffff;
+  --text: #0f2438;
+  --muted: #4b6278;
+  --accent: #0b6e8a;
+  --accent-contrast: #ffffff;
+  --border: #d5e1ea;
+  --error: #b91c1c;
+  --success: #15803d;
+  --heading-font: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --body-font: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+}
+
+body[data-theme="dark"] {
+  --bg: #0b141d;
+  --surface: #13212e;
+  --text: #e6f0f8;
+  --muted: #9cb3c9;
+  --accent: #38bdf8;
+  --accent-contrast: #06131c;
+  --border: #253b4f;
+  --error: #f87171;
+  --success: #4ade80;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+  line-height: 1.3;
+  margin-top: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(1140px, 92%);
+  margin-inline: auto;
+}
